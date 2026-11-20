@@ -13,6 +13,7 @@ payload:
   # - DOMAIN,emby.pilipiliultra.com # CF线路
   # - DOMAIN,streamer-cf.pilipiliultra.com # CF 推流域名
     # PiliPili X 結束バンド
+  - DOMAIN-SUFFIX,biliblili.uk
   - DOMAIN,genshin.biliblili.uk # CF线路
   - DOMAIN,bilibili.43992026.xyz # 电信线路
     # 纸片人
