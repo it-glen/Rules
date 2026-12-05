@@ -36,9 +36,8 @@ payload:
     # FWorks
   - DOMAIN,fworks-emby.webn.cc # CF线路
   - DOMAIN,fworks-emby.sylu.cc # CF线路
-    # Misty/魔仙堡
-  - DOMAIN,misty.cx # Misty，禁止直连
-  - IP-CIDR,82.152.162.202/32,no-resolve # 香港
+    # 茶百道
+  - DOMAIN,emby.chapanda.site # CF线路
     # SaturDay.Lite
   - DOMAIN,lite.saturdayent.top # SaturDay.Lite
   - DOMAIN,lite.saturdayvideo.top
