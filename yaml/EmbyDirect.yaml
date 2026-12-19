@@ -7,6 +7,9 @@ payload:
     # PiliPili X 結束バンド
   - DOMAIN,l5okyats-2lruf01f.biliblili.uk # 国内
   - DOMAIN-SUFFIX,bliibili.top # 推流
+    # CC公益
+  - DOMAIN,ccemby.eu.org # 主域名
+  - IP-CIDR,43.163.229.58/32,no-resolve # 主域名IP 东京 腾讯云
     # 二刺螈
   - DOMAIN-SUFFIX,cdn.bgp.yt
     # 冰镇西瓜
