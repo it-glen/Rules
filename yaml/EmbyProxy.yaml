@@ -45,8 +45,7 @@ payload:
     # CC公益
   - DOMAIN,cc.coemn.com # 主域名
   - IP-CIDR,129.150.48.48/32,no-resolve # 主域名IP
-  - DOMAIN,cc.mnyvc.xyz # CF线路
-  - DOMAIN-SUFFIX,carryz.net # 推流域名
+  - DOMAIN,play.ccisp.eu.org # 推流域名
     # 起点站
   - DOMAIN,test.28.al # CF线路
   - DOMAIN,us.aemby.de
